@@ -7,4 +7,4 @@ Google Chromeでしか動作しません。
 
 ### 診断結果一覧
 
-[こちらです。](Reslut)
+[こちらです。](https://github.com/hidekiugajin/assessment/wiki/Result)
